@@ -16,3 +16,5 @@
 *.elf
 *.opk
 web/*.wasm
+pcfx-sdl3-ui
+bios/pcfx.rom
